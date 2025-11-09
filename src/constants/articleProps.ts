@@ -177,3 +177,8 @@ export const defaultArticleState = {
 };
 
 export type ArticleStateType = typeof defaultArticleState;
+
+{
+	/* Создал отдельную константу для отступов между пунктами */
+}
+export const spacingSize = '50px';
